@@ -35,7 +35,12 @@ function Mark() {
 
 function Photo({ image, alt, className = '', eager = false }: { image: string; alt: string; className?: string; eager?: boolean }) {
   const [failed, setFailed] = useState(false)
-  return <div className={`photo ${className}`}>{failed ? <div className="photo-fallback"><Mark /><span>{alt} · Image unavailable</span></div> : <img src={`/images/${image}.webp`} alt={alt} loading={eager ? 'eager' : 'lazy'} onError={() => setFailed(true)} />}</div>
+  return <div className={`photo ${className}`}>{failed ? <div className="photo-fallback"><Mark /><span>{alt} · Image unavailable</span></div> : <img
+  src={`${import.meta.env.BASE_URL}images/${image}.webp`}
+  alt={alt}
+  loading={eager ? 'eager' : 'lazy'}
+  onError={() => setFailed(true)}
+ />}</div>
 }
 
 function magnetic(event: MouseEvent<HTMLAnchorElement>) {
