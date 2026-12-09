@@ -1,0 +1,10 @@
+{
+  "description": "Explore Sayed Ghani Kamrani’s work in international development, monitoring and evaluation, and sustainable impact through his portfolio, insights, and contact options.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
