@@ -148,7 +148,7 @@ const aboutPhotos = [
 
 function AboutGallery() {
   function renderPhoto({ image, title, alt, frame }: (typeof aboutPhotos)[number]) {
-    return <a key={image} className="work-card" href={`/images/${image}.webp`} target="_blank" rel="noreferrer" aria-label={`${title}, open full image in a new tab`}>
+    return <a key={image} className="work-card" href={`${import.meta.env.BASE_URL}images/${image}.webp`} target="_blank" rel="noreferrer" aria-label={`${title}, open full image in a new tab`}>
       <Photo image={image} alt={alt} className={`card-photo ${frame}`} />
       <div className="card-info"><h3>{title}</h3><span className="circle-arrow"><Icon name="ne" /></span></div>
     </a>
